@@ -1,0 +1,16 @@
+# MCUXpresso
+Debug/
+Release/
+*.axf
+*.o
+*.d
+*.su
+*.map
+*.launch
+.settings/
+.metadata/
+
+# PC de pruebas
+host/test_safe
+host/test_ui
+*.exe
