@@ -1,0 +1,178 @@
+Caja fuerte: prueba de base. CTIMER0=96000000 Hz
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Presiona SW2, el teclado, o escribe en la terminal (se hace eco).
+ms=1000  temp=29.68 C  err=0  lcd_err=0
+ms=2000  temp=29.68 C  err=0  lcd_err=0
+ms=3000  temp=29.68 C  err=0  lcd_err=0
+ms=4000  temp=29.68 C  err=0  lcd_err=0
+ms=5000  temp=29.68 C  err=0  lcd_err=0
+ms=6000  temp=29.68 C  err=0  lcd_err=0
+ms=7000  temp=29.75 C  err=0  lcd_err=0
+ms=8000  temp=29.62 C  err=0  lcd_err=0
+TECLA: 1 (total=1)
+TECLA: 2 (total=2)
+ms=9000  temp=29.68 C  err=0  lcd_err=0
+ms=10000  temp=29.62 C  err=0  lcd_err=0
+TECLA: 3 (total=3)
+ms=11000  temp=29.68 C  err=0  lcd_err=0
+TECLA: A (total=4)
+TECLA: 4 (total=5)
+ms=12000  temp=29.62 C  err=0  lcd_err=0
+TECLA: 5 (total=6)
+ms=13000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 6 (total=7)
+TECLA: B (total=8)
+ms=14000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 7 (total=9)
+TECLA: 8 (total=10)
+ms=15000  temp=29.62 C  err=0  lcd_err=0
+TECLA: 9 (total=11)
+TECLA: C (total=12)
+ms=16000  temp=29.62 C  err=0  lcd_err=0
+TECLA: * (total=13)
+ms=17000  temp=29.62 C  err=0  lcd_err=0
+TECLA: 0 (total=14)
+ms=18000  temp=29.62 C  err=0  lcd_err=0
+TECLA: # (total=15)
+ms=19000  temp=29.62 C  err=0  lcd_err=0
+TECLA: # (total=16)
+ms=20000  temp=29.62 C  err=0  lcd_err=0
+TECLA: D (total=17)
+ms=21000  temp=29.62 C  err=0  lcd_err=0
+ms=22000  temp=29.68 C  err=0  lcd_err=0
+ms=23000  temp=29.62 C  err=0  lcd_err=0
+ms=24000  temp=29.62 C  err=0  lcd_err=0
+ms=25000  temp=29.62 C  err=0  lcd_err=0
+ms=26000  temp=29.62 C  err=0  lcd_err=0
+ms=27000  temp=29.62 C  err=0  lcd_err=0
+ms=28000  temp=29.62 C  err=0  lcd_err=0
+ms=29000  temp=29.62 C  err=0  lcd_err=0
+ms=30000  temp=29.68 C  err=0  lcd_err=0
+ms=31000  temp=29.62 C  err=0  lcd_err=0
+ms=32000  temp=29.62 C  err=0  lcd_err=0
+ms=33000  temp=29.62 C  err=0  lcd_err=0
+ms=34000  temp=29.62 C  err=0  lcd_err=0
+ms=35000  temp=29.62 C  err=0  lcd_err=0
+ms=36000  temp=29.62 C  err=0  lcd_err=0
+ms=37000  temp=29.62 C  err=0  lcd_err=0
+ms=38000  temp=29.62 C  err=0  lcd_err=0
+ms=39000  temp=29.56 C  err=0  lcd_err=0
+ms=40000  temp=29.62 C  err=0  lcd_err=0
+ms=41000  temp=29.62 C  err=0  lcd_err=0
+ms=42000  temp=29.62 C  err=0  lcd_err=0
+ms=43000  temp=29.62 C  err=0  lcd_err=0
+ms=44000  temp=29.62 C  err=0  lcd_err=0
+ms=45000  temp=29.62 C  err=0  lcd_err=0
+ms=46000  temp=29.62 C  err=0  lcd_err=0
+ms=47000  temp=29.62 C  err=0  lcd_err=0
+ms=48000  temp=29.62 C  err=0  lcd_err=0
+ms=49000  temp=29.62 C  err=0  lcd_err=0
+ms=50000  temp=29.56 C  err=0  lcd_err=0
+ms=51000  temp=29.56 C  err=0  lcd_err=0
+ms=52000  temp=29.68 C  err=0  lcd_err=0
+ms=53000  temp=29.56 C  err=0  lcd_err=0
+ms=54000  temp=29.68 C  err=0  lcd_err=0
+ms=55000  temp=29.62 C  err=0  lcd_err=0
+ms=56000  temp=29.62 C  err=0  lcd_err=0
+ms=57000  temp=29.56 C  err=0  lcd_err=0
+ms=58000  temp=29.62 C  err=0  lcd_err=0
+ms=59000  temp=29.56 C  err=0  lcd_err=0
+ms=60000  temp=29.62 C  err=0  lcd_err=0
+ms=61000  temp=29.56 C  err=0  lcd_err=0
+ms=62000  temp=29.62 C  err=0  lcd_err=0
+ms=63000  temp=29.56 C  err=0  lcd_err=0
+ms=64000  temp=29.62 C  err=0  lcd_err=0
+ms=65000  temp=29.62 C  err=0  lcd_err=0
+ms=66000  temp=29.56 C  err=0  lcd_err=0
+ms=67000  temp=29.56 C  err=0  lcd_err=0
+ms=68000  temp=29.56 C  err=0  lcd_err=0
+ms=69000  temp=29.62 C  err=0  lcd_err=0
+ms=70000  temp=29.62 C  err=0  lcd_err=0
+ms=71000  temp=29.62 C  err=0  lcd_err=0
+ms=72000  temp=29.56 C  err=0  lcd_err=0
+ms=73000  temp=29.56 C  err=0  lcd_err=0
+ms=74000  temp=29.56 C  err=0  lcd_err=0
+ms=75000  temp=29.62 C  err=0  lcd_err=0
+ms=76000  temp=29.62 C  err=0  lcd_err=0
+ms=77000  temp=29.62 C  err=0  lcd_err=0
+ms=78000  temp=29.62 C  err=0  lcd_err=0
+ms=79000  temp=29.62 C  err=0  lcd_err=0
+ms=80000  temp=29.62 C  err=0  lcd_err=0
+ms=81000  temp=29.62 C  err=0  lcd_err=0
+ms=82000  temp=29.56 C  err=0  lcd_err=0
+ms=83000  temp=29.56 C  err=0  lcd_err=0
+ms=84000  temp=29.62 C  err=0  lcd_err=0
+ms=85000  temp=29.56 C  err=0  lcd_err=0
+ms=86000  temp=29.56 C  err=0  lcd_err=0
+ms=87000  temp=29.56 C  err=0  lcd_err=0
+ms=88000  temp=29.50 C  err=0  lcd_err=0
+ms=89000  temp=29.62 C  err=0  lcd_err=0
+ms=90000  temp=29.56 C  err=0  lcd_err=0
+ms=91000  temp=29.62 C  err=0  lcd_err=0
+ms=92000  temp=29.56 C  err=0  lcd_err=0
+ms=93000  temp=29.56 C  err=0  lcd_err=0
+ms=94000  temp=29.62 C  err=0  lcd_err=0
+ms=95000  temp=29.62 C  err=0  lcd_err=0
+ms=96000  temp=29.56 C  err=0  lcd_err=0
+ms=97000  temp=29.56 C  err=0  lcd_err=0
+ms=98000  temp=29.56 C  err=0  lcd_err=0
+ms=99000  temp=29.56 C  err=0  lcd_err=0
+ms=100000  temp=29.56 C  err=0  lcd_err=0
+ms=101000  temp=29.56 C  err=0  lcd_err=0
+ms=102000  temp=29.56 C  err=0  lcd_err=0
+ms=103000  temp=29.56 C  err=0  lcd_err=0
+ms=104000  temp=29.56 C  err=0  lcd_err=0
+ms=105000  temp=29.56 C  err=0  lcd_err=0
+ms=106000  temp=29.56 C  err=0  lcd_err=0
+ms=107000  temp=29.56 C  err=0  lcd_err=0
+ms=108000  temp=29.62 C  err=0  lcd_err=0
+ms=109000  temp=29.56 C  err=0  lcd_err=0
+ms=110000  temp=29.56 C  err=0  lcd_err=0
+ms=111000  temp=29.56 C  err=0  lcd_err=0
+ms=112000  temp=29.62 C  err=0  lcd_err=0
+ms=113000  temp=29.56 C  err=0  lcd_err=0
+ms=114000  temp=29.56 C  err=0  lcd_err=0
+ms=115000  temp=29.56 C  err=0  lcd_err=0
+ms=116000  temp=29.56 C  err=0  lcd_err=0
+ms=117000  temp=29.62 C  err=0  lcd_err=0
+ms=118000  temp=29.56 C  err=0  lcd_err=0
+ms=119000  temp=29.50 C  err=0  lcd_err=0
+ms=120000  temp=29.62 C  err=0  lcd_err=0
+ms=121000  temp=29.56 C  err=0  lcd_err=0
+ms=122000  temp=29.56 C  err=0  lcd_err=0
+ms=123000  temp=29.50 C  err=0  lcd_err=0
+ms=124000  temp=29.56 C  err=0  lcd_err=0
+ms=125000  temp=29.56 C  err=0  lcd_err=0
+ms=126000  temp=29.56 C  err=0  lcd_err=0
+ms=127000  temp=29.56 C  err=0  lcd_err=0
+ms=128000  temp=29.56 C  err=0  lcd_err=0
+ms=129000  temp=29.50 C  err=0  lcd_err=0
+ms=130000  temp=29.56 C  err=0  lcd_err=0
+ms=131000  temp=29.56 C  err=0  lcd_err=0
+ms=132000  temp=29.56 C  err=0  lcd_err=0
+ms=133000  temp=29.56 C  err=0  lcd_err=0
+ms=134000  temp=29.56 C  err=0  lcd_err=0
+ms=135000  temp=29.50 C  err=0  lcd_err=0
+ms=136000  temp=29.56 C  err=0  lcd_err=0
+ms=137000  temp=29.50 C  err=0  lcd_err=0
+ms=138000  temp=29.50 C  err=0  lcd_err=0
+ms=139000  temp=29.50 C  err=0  lcd_err=0
+ms=140000  temp=29.50 C  err=0  lcd_err=0
+ms=141000  temp=29.56 C  err=0  lcd_err=0
+ms=142000  temp=29.50 C  err=0  lcd_err=0
+ms=143000  temp=29.50 C  err=0  lcd_err=0
+ms=144000  temp=29.50 C  err=0  lcd_err=0
+ms=145000  temp=29.50 C  err=0  lcd_err=0
+ms=146000  temp=29.56 C  err=0  lcd_err=0
+ms=147000  temp=29.50 C  err=0  lcd_err=0
+ms=148000  temp=29.50 C  err=0  lcd_err=0
+ms=149000  temp=29.50 C  err=0  lcd_err=0
+ms=150000  temp=29.50 C  err=0  lcd_err=0
+ms=151000  temp=29.50 C  err=0  lcd_err=0
+ms=152000  temp=29.50 C  err=0  lcd_err=0
+ms=153000  temp=29.50 C  err=0  lcd_err=0
+ms=154000  temp=29.56 C  err=0  lcd_err=0
+ms=155000  temp=29.56 C  err=0  lcd_err=0
+ms=156000  temp=29.50 C  err=0  lcd_err=0
+ms=157000  temp=29.50 C  err=0  lcd_err=0

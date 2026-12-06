@@ -1,4 +1,5 @@
 #include <stdbool.h>
+#include <stdio.h>
 
 #include "board.h"
 #include "peripherals.h"
@@ -12,14 +13,17 @@
 #include "sw2_app.h"
 #include "keypad_app.h"
 #include "temp_app.h"
+#include "lcd_app.h"
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado y sensor de temperatura).
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor y LCD).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
     uint32_t last = 0U;
+    uint32_t lastLcd = 0U;
     uint32_t clk;
     uint8_t  b;
+    char     lastKey = '-';
     bool     tempOk;
 
     BOARD_InitBootPins();
@@ -31,10 +35,19 @@ int main(void)
     Uart_Init();
     Sw2_Init();
     Keypad_Init();
-    tempOk = Temp_Init();
+    tempOk = Temp_Init();      /* inicia el I2C que usa tambien la LCD */
+    Lcd_Init();
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
     Uart_Printf("I2C P3T1755: %s\r\n", tempOk ? "responde" : "SIN RESPUESTA");
+    if (Lcd_Address() != 0U)
+    {
+        Uart_Printf("LCD I2C: responde en 0x%02X\r\n", (unsigned)Lcd_Address());
+    }
+    else
+    {
+        Uart_Printf("LCD I2C: NO RESPONDE (revisa SDA/SCL, GND y 5V)\r\n");
+    }
     Uart_Printf("Presiona SW2, el teclado, o escribe en la terminal (se hace eco).\r\n");
 
     while (1)
@@ -42,13 +55,28 @@ int main(void)
         uint32_t now = Tick_GetMs();
 
         Temp_Service(now);
+        Lcd_Service(now);
+
+        if (Time_Due(now, &lastLcd, 500U))
+        {
+            char l0[20];
+            char l1[20];
+            int32_t t = Temp_GetCentiC();
+
+            (void)snprintf(l0, sizeof(l0), "Caja fuerte %lus", (unsigned long)(now / 1000U));
+            (void)snprintf(l1, sizeof(l1), "T=%ld.%01ldC Tecla:%c", (long)(t / 100),
+                           (long)((t % 100) / 10), lastKey);
+            (void)Lcd_Print(0U, l0);
+            (void)Lcd_Print(1U, l1);
+        }
 
         if (Time_Due(now, &last, 1000U))
         {
             int32_t t = Temp_GetCentiC();
 
-            Uart_Printf("ms=%lu  temp=%ld.%02ld C  err=%lu\r\n", (unsigned long)now,
-                        (long)(t / 100), (long)(t % 100), (unsigned long)Temp_ErrorCount());
+            Uart_Printf("ms=%lu  temp=%ld.%02ld C  err=%lu  lcd_err=%lu\r\n", (unsigned long)now,
+                        (long)(t / 100), (long)(t % 100), (unsigned long)Temp_ErrorCount(),
+                        (unsigned long)Lcd_ErrorCount());
         }
 
         if (Sw2_Service(now))
@@ -58,7 +86,8 @@ int main(void)
 
         if (Keypad_Service(now))
         {
-            Uart_Printf("TECLA: %c (total=%lu)\r\n", Keypad_LastKey(), (unsigned long)Keypad_PressCount());
+            lastKey = Keypad_LastKey();
+            Uart_Printf("TECLA: %c (total=%lu)\r\n", lastKey, (unsigned long)Keypad_PressCount());
         }
 
         while (Uart_ReadByte(&b))
