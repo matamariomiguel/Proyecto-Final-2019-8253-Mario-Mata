@@ -7,6 +7,7 @@
 #include "clock_config.h"
 
 #include "app_config.h"
+#include "app_params.h"
 #include "app_time.h"
 #include "tick_app.h"
 #include "uart_app.h"
@@ -14,17 +15,21 @@
 #include "keypad_app.h"
 #include "temp_app.h"
 #include "lcd_app.h"
+#include "leds_app.h"
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor y LCD).
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor, LCD y LEDs).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
     uint32_t last = 0U;
     uint32_t lastLcd = 0U;
+    uint32_t lastBlink = 0U;
     uint32_t clk;
     uint8_t  b;
     char     lastKey = '-';
     bool     tempOk;
+    bool     blink = false;
+    bool     blinkOn = false;
 
     BOARD_InitBootPins();
     BOARD_InitBootClocks();
@@ -37,6 +42,7 @@ int main(void)
     Keypad_Init();
     tempOk = Temp_Init();      /* inicia el I2C que usa tambien la LCD */
     Lcd_Init();
+    Leds_Init();
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
     Uart_Printf("I2C P3T1755: %s\r\n", tempOk ? "responde" : "SIN RESPUESTA");
@@ -48,7 +54,7 @@ int main(void)
     {
         Uart_Printf("LCD I2C: NO RESPONDE (revisa SDA/SCL, GND y 5V)\r\n");
     }
-    Uart_Printf("Presiona SW2, el teclado, o escribe en la terminal (se hace eco).\r\n");
+    Uart_Printf("LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga todo.\r\n");
 
     while (1)
     {
@@ -56,6 +62,12 @@ int main(void)
 
         Temp_Service(now);
         Lcd_Service(now);
+
+        if (blink && Time_Due(now, &lastBlink, APP_ALARM_BLINK_MS))
+        {
+            blinkOn = !blinkOn;
+            Leds_Set(false, blinkOn);
+        }
 
         if (Time_Due(now, &lastLcd, 500U))
         {
@@ -81,13 +93,50 @@ int main(void)
 
         if (Sw2_Service(now))
         {
-            Uart_Printf("SW2 #%lu en %lu ms\r\n", (unsigned long)Sw2_Count(), (unsigned long)now);
+            blink = false;
+            Leds_Set(false, false);
+            Uart_Printf("SW2 #%lu en %lu ms: LEDs apagados\r\n", (unsigned long)Sw2_Count(), (unsigned long)now);
         }
 
         if (Keypad_Service(now))
         {
             lastKey = Keypad_LastKey();
             Uart_Printf("TECLA: %c (total=%lu)\r\n", lastKey, (unsigned long)Keypad_PressCount());
+
+            if (lastKey == 'A')
+            {
+                blink = false;
+                Leds_Set(true, false);
+                Uart_Printf("LED: verde\r\n");
+            }
+            else if (lastKey == 'B')
+            {
+                blink = false;
+                Leds_Set(false, true);
+                Uart_Printf("LED: rojo\r\n");
+            }
+            else if (lastKey == 'C')
+            {
+                blink = false;
+                Leds_Set(true, true);
+                Uart_Printf("LED: ambos\r\n");
+            }
+            else if (lastKey == 'D')
+            {
+                blink = false;
+                Leds_Set(false, false);
+                Uart_Printf("LED: ninguno\r\n");
+            }
+            else if (lastKey == '*')
+            {
+                blink = true;
+                lastBlink = now;
+                Uart_Printf("LED: rojo parpadeando\r\n");
+            }
+            else
+            {
+                /* otras teclas: sin accion */
+            }
         }
 
         while (Uart_ReadByte(&b))
