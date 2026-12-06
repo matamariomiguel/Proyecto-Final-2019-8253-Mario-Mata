@@ -1,3 +1,5 @@
+#include <stdbool.h>
+
 #include "board.h"
 #include "peripherals.h"
 #include "pin_mux.h"
@@ -9,14 +11,16 @@
 #include "uart_app.h"
 #include "sw2_app.h"
 #include "keypad_app.h"
+#include "temp_app.h"
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2 y teclado).
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado y sensor de temperatura).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
     uint32_t last = 0U;
     uint32_t clk;
     uint8_t  b;
+    bool     tempOk;
 
     BOARD_InitBootPins();
     BOARD_InitBootClocks();
@@ -27,17 +31,24 @@ int main(void)
     Uart_Init();
     Sw2_Init();
     Keypad_Init();
+    tempOk = Temp_Init();
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
+    Uart_Printf("I2C P3T1755: %s\r\n", tempOk ? "responde" : "SIN RESPUESTA");
     Uart_Printf("Presiona SW2, el teclado, o escribe en la terminal (se hace eco).\r\n");
 
     while (1)
     {
         uint32_t now = Tick_GetMs();
 
+        Temp_Service(now);
+
         if (Time_Due(now, &last, 1000U))
         {
-            Uart_Printf("ms=%lu\r\n", (unsigned long)now);
+            int32_t t = Temp_GetCentiC();
+
+            Uart_Printf("ms=%lu  temp=%ld.%02ld C  err=%lu\r\n", (unsigned long)now,
+                        (long)(t / 100), (long)(t % 100), (unsigned long)Temp_ErrorCount());
         }
 
         if (Sw2_Service(now))
