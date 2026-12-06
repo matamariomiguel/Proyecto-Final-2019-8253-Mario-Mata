@@ -1,0 +1,29 @@
+Caja fuerte: prueba de base. CTIMER0=96000000 Hz
+Presiona SW2 o escribe en la terminal (se hace eco).
+ms=1000
+ms=2000
+ms=3000
+ms=4000
+SW2 #1 en 4785 ms
+ms=5000
+ms=6000
+ms=7000
+ms=8000
+SW2 #2 en 8054 ms
+ms=9000
+ms=10000
+ms=11000
+ms=12000
+ms=13000
+ms=14000
+ms=15000
+ms=16000
+ms=17000
+ms=18000
+ms=19000
+ms=20000
+ms=21000
+ms=22000
+ms=23000
+ms=24000
+ms=25000

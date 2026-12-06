@@ -1,48 +1,56 @@
-/*
- * Copyright 2016-2026 NXP
- * All rights reserved.
- *
- * SPDX-License-Identifier: BSD-3-Clause
- */
-
-/**
- * @file    Caja-Fuerte-2019-8253.c
- * @brief   Application entry point.
- */
-#include <stdio.h>
 #include "board.h"
 #include "peripherals.h"
 #include "pin_mux.h"
 #include "clock_config.h"
-#include "fsl_debug_console.h"
-/* TODO: insert other include files here. */
 
-/* TODO: insert other definitions and declarations here. */
+#include "app_config.h"
+#include "app_time.h"
+#include "tick_app.h"
+#include "uart_app.h"
+#include "sw2_app.h"
 
-/*
- * @brief   Application entry point.
- */
-int main(void) {
+/* MAIN TEMPORAL de prueba de la base (tick, UART y SW2).
+   Se reemplaza por el main definitivo al integrar la aplicacion. */
+int main(void)
+{
+    uint32_t last = 0U;
+    uint32_t clk;
+    uint8_t  b;
 
-    /* Init board hardware. */
     BOARD_InitBootPins();
     BOARD_InitBootClocks();
     BOARD_InitBootPeripherals();
-#ifndef BOARD_INIT_DEBUG_CONSOLE_PERIPHERAL
-    /* Init FSL debug console. */
     BOARD_InitDebugConsole();
-#endif
 
-    PRINTF("Hello World\r\n");
+    clk = Tick_Init();
+    Uart_Init();
+    Sw2_Init();
 
-    /* Force the counter to be placed into memory. */
-    volatile static int i = 0 ;
-    /* Enter an infinite loop, just incrementing a counter. */
-    while(1) {
-        i++ ;
-        /* 'Dummy' NOP to allow source level single stepping of
-            tight while() loop */
-        __asm volatile ("nop");
+    Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
+    Uart_Printf("Presiona SW2 o escribe en la terminal (se hace eco).\r\n");
+
+    while (1)
+    {
+        uint32_t now = Tick_GetMs();
+
+        if (Time_Due(now, &last, 1000U))
+        {
+            Uart_Printf("ms=%lu\r\n", (unsigned long)now);
+        }
+
+        if (Sw2_Service(now))
+        {
+            Uart_Printf("SW2 #%lu en %lu ms\r\n", (unsigned long)Sw2_Count(), (unsigned long)now);
+        }
+
+        while (Uart_ReadByte(&b))
+        {
+            char e[2];
+
+            e[0] = (char)b;
+            e[1] = '\0';
+            Uart_Puts(e);
+        }
+        Uart_TxService();
     }
-    return 0 ;
 }
