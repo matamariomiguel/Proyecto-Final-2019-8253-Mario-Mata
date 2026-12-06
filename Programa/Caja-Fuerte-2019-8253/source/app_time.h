@@ -21,7 +21,7 @@ static inline bool Time_Due(uint32_t now, uint32_t *last, uint32_t period)
     *last += period;
     if (Time_Elapsed(now, *last) >= period)
     {
-        *last = now;a
+        *last = now;
     }
     return true;
 }
