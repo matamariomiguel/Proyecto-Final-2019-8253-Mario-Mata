@@ -8,8 +8,9 @@
 #include "tick_app.h"
 #include "uart_app.h"
 #include "sw2_app.h"
+#include "keypad_app.h"
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART y SW2).
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2 y teclado).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
@@ -25,9 +26,10 @@ int main(void)
     clk = Tick_Init();
     Uart_Init();
     Sw2_Init();
+    Keypad_Init();
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
-    Uart_Printf("Presiona SW2 o escribe en la terminal (se hace eco).\r\n");
+    Uart_Printf("Presiona SW2, el teclado, o escribe en la terminal (se hace eco).\r\n");
 
     while (1)
     {
@@ -41,6 +43,11 @@ int main(void)
         if (Sw2_Service(now))
         {
             Uart_Printf("SW2 #%lu en %lu ms\r\n", (unsigned long)Sw2_Count(), (unsigned long)now);
+        }
+
+        if (Keypad_Service(now))
+        {
+            Uart_Printf("TECLA: %c (total=%lu)\r\n", Keypad_LastKey(), (unsigned long)Keypad_PressCount());
         }
 
         while (Uart_ReadByte(&b))
