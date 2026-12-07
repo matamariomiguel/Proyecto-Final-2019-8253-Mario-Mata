@@ -17,17 +17,15 @@
 #include "lcd_app.h"
 #include "leds_app.h"
 #include "max7219_app.h"
+#include "buzzer_app.h"
 
 /* Iconos de prueba: bit 7 de cada fila = columna izquierda */
 static const uint8_t k_lock[8]  = { 0x3CU, 0x42U, 0x42U, 0x7EU, 0x7EU, 0x7EU, 0x00U, 0x00U };
 static const uint8_t k_check[8] = { 0x00U, 0x01U, 0x03U, 0x86U, 0xCCU, 0x78U, 0x30U, 0x00U };
 static const uint8_t k_pch[8]   = { 0x7CU, 0x66U, 0x66U, 0x7CU, 0x60U, 0x60U, 0x00U, 0x00U };
 static const uint8_t k_cross[8] = { 0x81U, 0x42U, 0x24U, 0x18U, 0x18U, 0x24U, 0x42U, 0x81U };
-static const uint8_t k_full[8]  = { 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU };
-static const uint8_t k_blank[8] = { 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U };
-static const uint8_t k_dot[8]   = { 0x80U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U };
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor, LCD, LEDs y matriz).
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor, LCD, LEDs, matriz y buzzer).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
@@ -54,6 +52,7 @@ int main(void)
     Lcd_Init();
     Leds_Init();
     Max7219_Init();
+    Buzzer_Init();
     (void)Max7219_Draw(k_lock);
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
@@ -66,8 +65,9 @@ int main(void)
     {
         Uart_Printf("LCD I2C: NO RESPONDE (revisa SDA/SCL, GND y 5V)\r\n");
     }
-    Uart_Printf("Matriz: 1=candado 2=palomita 3=P 4=X 5=todo 6=apagada 7=punto superior izquierdo\r\n");
-    Uart_Printf("LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga los LEDs.\r\n");
+    Uart_Printf("Matriz: 1=candado 2=palomita 3=P 4=X\r\n");
+    Uart_Printf("Buzzer: 5=tecla 6=abrir 7=incorrecto 8=alarma 9=cerrar 0=guardado #=silencio\r\n");
+    Uart_Printf("LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga todo.\r\n");
 
     while (1)
     {
@@ -76,6 +76,7 @@ int main(void)
         Temp_Service(now);
         Lcd_Service(now);
         Max7219_Service(now);
+        Buzzer_Service(now);
 
         if (blink && Time_Due(now, &lastBlink, APP_ALARM_BLINK_MS))
         {
@@ -100,16 +101,18 @@ int main(void)
         {
             int32_t t = Temp_GetCentiC();
 
-            Uart_Printf("ms=%lu  temp=%ld.%02ld C  err=%lu  lcd_err=%lu\r\n", (unsigned long)now,
+            Uart_Printf("ms=%lu  temp=%ld.%02ld C  err=%lu  lcd_err=%lu  buzzer=%s\r\n", (unsigned long)now,
                         (long)(t / 100), (long)(t % 100), (unsigned long)Temp_ErrorCount(),
-                        (unsigned long)Lcd_ErrorCount());
+                        (unsigned long)Lcd_ErrorCount(), Buzzer_IsPlaying() ? "suena" : "callado");
         }
 
         if (Sw2_Service(now))
         {
             blink = false;
             Leds_Set(false, false);
-            Uart_Printf("SW2 #%lu en %lu ms: LEDs apagados\r\n", (unsigned long)Sw2_Count(), (unsigned long)now);
+            Buzzer_Stop();
+            Uart_Printf("SW2 #%lu en %lu ms: LEDs y buzzer apagados\r\n", (unsigned long)Sw2_Count(),
+                        (unsigned long)now);
         }
 
         if (Keypad_Service(now))
@@ -121,9 +124,13 @@ int main(void)
             else if (lastKey == '2') { (void)Max7219_Draw(k_check); Uart_Printf("Matriz: palomita\r\n"); }
             else if (lastKey == '3') { (void)Max7219_Draw(k_pch);   Uart_Printf("Matriz: P\r\n"); }
             else if (lastKey == '4') { (void)Max7219_Draw(k_cross); Uart_Printf("Matriz: X\r\n"); }
-            else if (lastKey == '5') { (void)Max7219_Draw(k_full);  Uart_Printf("Matriz: todo encendido\r\n"); }
-            else if (lastKey == '6') { (void)Max7219_Draw(k_blank); Uart_Printf("Matriz: apagada\r\n"); }
-            else if (lastKey == '7') { (void)Max7219_Draw(k_dot);   Uart_Printf("Matriz: punto superior izquierdo\r\n"); }
+            else if (lastKey == '5') { Buzzer_Play(BUZ_KEY, now);   Uart_Printf("Buzzer: tecla\r\n"); }
+            else if (lastKey == '6') { Buzzer_Play(BUZ_OPEN, now);  Uart_Printf("Buzzer: abrir\r\n"); }
+            else if (lastKey == '7') { Buzzer_Play(BUZ_WRONG, now); Uart_Printf("Buzzer: PIN incorrecto\r\n"); }
+            else if (lastKey == '8') { Buzzer_Play(BUZ_ALARM, now); Uart_Printf("Buzzer: alarma (# la detiene)\r\n"); }
+            else if (lastKey == '9') { Buzzer_Play(BUZ_CLOSE, now); Uart_Printf("Buzzer: cerrar\r\n"); }
+            else if (lastKey == '0') { Buzzer_Play(BUZ_SAVED, now); Uart_Printf("Buzzer: guardado\r\n"); }
+            else if (lastKey == '#') { Buzzer_Stop();               Uart_Printf("Buzzer: silencio\r\n"); }
             else if (lastKey == 'A') { blink = false; Leds_Set(true, false);  Uart_Printf("LED: verde\r\n"); }
             else if (lastKey == 'B') { blink = false; Leds_Set(false, true);  Uart_Printf("LED: rojo\r\n"); }
             else if (lastKey == 'C') { blink = false; Leds_Set(true, true);   Uart_Printf("LED: ambos\r\n"); }

@@ -1,0 +1,222 @@
+Caja fuerte: prueba de base. CTIMER0=96000000 Hz
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Matriz: 1=candado 2=palomita 3=P 4=X
+Buzzer: 5=tecla 6=abrir 7=incorrecto 8=alarma 9=cerrar 0=guardado #=silencio
+LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga todo.
+ms=1000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=2000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=3000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=4000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=5000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=6000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=7000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=8000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=9000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=10000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=11000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=12000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=13000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=14000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=15000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=16000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=17000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=18000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=19000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=20000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=21000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=22000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 1 (total=1)
+Matriz: candado
+ms=23000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 2 (total=2)
+Matriz: palomita
+ms=24000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=25000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 3 (total=3)
+Matriz: P
+TECLA: 4 (total=4)
+Matriz: X
+ms=26000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 5 (total=5)
+Buzzer: tecla
+ms=27000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 5 (total=6)
+Buzzer: tecla
+ms=28000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 6 (total=7)
+Buzzer: abrir
+ms=29000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=30000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 0 (total=8)
+Buzzer: guardado
+TECLA: 0 (total=9)
+Buzzer: guardado
+ms=31000  temp=29.81 C  err=0  lcd_err=0  buzzer=suena
+TECLA: 0 (total=10)
+Buzzer: guardado
+ms=32000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 0 (total=11)
+Buzzer: guardado
+ms=33000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: * (total=12)
+LED: rojo parpadeando
+ms=34000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 7 (total=13)
+Buzzer: PIN incorrecto
+ms=35000  temp=29.87 C  err=0  lcd_err=0  buzzer=suena
+ms=36000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 4 (total=14)
+Matriz: X
+ms=37000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=38000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 5 (total=15)
+Buzzer: tecla
+ms=39000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 6 (total=16)
+Buzzer: abrir
+ms=40000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 9 (total=17)
+Buzzer: cerrar
+ms=41000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=42000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=43000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=44000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=45000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=46000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=47000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=48000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=49000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=50000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=51000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=52000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=53000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=54000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=55000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=56000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=57000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=58000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=59000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=60000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=61000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=62000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=63000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=64000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=65000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=66000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=67000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=68000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=69000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=70000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=71000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=72000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=73000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=74000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=75000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=76000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=77000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=78000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=79000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=80000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=81000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=82000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=83000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=84000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=85000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=86000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=87000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=88000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=89000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=90000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=91000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=92000  temp=29.93 C  err=0  lcd_err=0  buzzer=callado
+ms=93000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=94000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=95000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=96000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=97000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=98000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=99000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=100000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=101000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=102000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=103000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=104000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=105000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=106000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=107000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 8 (total=18)
+Buzzer: alarma (# la detiene)
+ms=108000  temp=29.87 C  err=0  lcd_err=0  buzzer=suena
+ms=109000  temp=29.87 C  err=0  lcd_err=0  buzzer=suena
+TECLA: 5 (total=19)
+Buzzer: tecla
+ms=110000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 1 (total=20)
+Matriz: candado
+ms=111000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 2 (total=21)
+Matriz: palomita
+TECLA: 3 (total=22)
+Matriz: P
+ms=112000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 4 (total=23)
+Matriz: X
+TECLA: 5 (total=24)
+Buzzer: tecla
+ms=113000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 6 (total=25)
+Buzzer: abrir
+TECLA: B (total=26)
+LED: rojo
+ms=114000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: C (total=27)
+LED: ambos
+ms=115000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 9 (total=28)
+Buzzer: cerrar
+ms=116000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 8 (total=29)
+Buzzer: alarma (# la detiene)
+ms=117000  temp=29.81 C  err=0  lcd_err=0  buzzer=suena
+TECLA: 0 (total=30)
+Buzzer: guardado
+ms=118000  temp=29.87 C  err=0  lcd_err=0  buzzer=suena
+TECLA: 0 (total=31)
+Buzzer: guardado
+ms=119000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: # (total=32)
+Buzzer: silencio
+ms=120000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+TECLA: * (total=33)
+LED: rojo parpadeando
+ms=121000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=122000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: D (total=34)
+LED: ninguno
+ms=123000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+TECLA: 8 (total=35)
+Buzzer: alarma (# la detiene)
+ms=124000  temp=29.81 C  err=0  lcd_err=0  buzzer=suena
+ms=125000  temp=29.87 C  err=0  lcd_err=0  buzzer=suena
+TECLA: 5 (total=36)
+Buzzer: tecla
+ms=126000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=127000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=128000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=129000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=130000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=131000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=132000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=133000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=134000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=135000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=136000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=137000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=138000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=139000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=140000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=141000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
+ms=142000  temp=29.93 C  err=0  lcd_err=0  buzzer=callado
+ms=143000  temp=29.81 C  err=0  lcd_err=0  buzzer=callado
+ms=144000  temp=29.87 C  err=0  lcd_err=0  buzzer=callado
