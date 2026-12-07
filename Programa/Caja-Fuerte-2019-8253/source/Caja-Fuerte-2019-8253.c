@@ -1,5 +1,6 @@
 #include <stdbool.h>
 #include <stdio.h>
+#include <string.h>
 
 #include "board.h"
 #include "peripherals.h"
@@ -19,6 +20,7 @@
 #include "max7219_app.h"
 #include "buzzer_app.h"
 #include "safe_logic.h"
+#include "safe_ui.h"
 
 static const char *EventName(safe_event_t ev)
 {
@@ -39,7 +41,6 @@ static const char *EventName(safe_event_t ev)
     }
 }
 
-/* Reaccion minima a los eventos: sonido y LEDs. La LCD y la matriz llegan en la siguiente etapa. */
 static void React(safe_event_t ev, uint32_t now)
 {
     switch (ev)
@@ -59,15 +60,35 @@ static void React(safe_event_t ev, uint32_t now)
     }
 }
 
-/* MAIN TEMPORAL de prueba de la logica en la placa. Se reemplaza por el main definitivo. */
+/* LEDs segun el estado: rojo = bloqueada, verde = abierta, rojo parpadeando = alarma */
+static void UpdateLeds(uint32_t now)
+{
+    switch (Safe_State())
+    {
+    case SAFE_OPEN:
+    case SAFE_CHANGE:
+        Leds_Set(true, false);
+        break;
+    case SAFE_ALARM:
+        Leds_Set(false, SafeUi_RedBlink(now) != 0U);
+        break;
+    default:
+        Leds_Set(false, true);
+        break;
+    }
+}
+
+/* MAIN TEMPORAL de prueba de la interfaz (logica + LCD + matriz + LEDs + buzzer).
+   Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
     uint32_t last = 0U;
-    uint32_t lastBlink = 0U;
+    uint32_t lastLcd = 0U;
+    uint32_t lastMatrix = 0U;
     uint32_t clk;
     uint8_t  b;
-    bool     blinkOn = false;
-    safe_state_t prev = SAFE_LOCKED;
+    char     shown0[17] = "";
+    char     shown1[17] = "";
 
     BOARD_InitBootPins();
     BOARD_InitBootClocks();
@@ -78,18 +99,15 @@ int main(void)
     Uart_Init();
     Sw2_Init();
     Keypad_Init();
-    (void)Temp_Init();
+    (void)Temp_Init();         /* inicia el I2C que usa tambien la LCD */
     Lcd_Init();
     Leds_Init();
     Max7219_Init();
     Buzzer_Init();
     Safe_Init(Tick_GetMs());
 
-    Leds_Set(false, true);
-
-    Uart_Printf("Caja fuerte: prueba de la logica. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
+    Uart_Printf("Caja fuerte: prueba de la interfaz. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
     Uart_Printf("PIN de fabrica 1234. # confirma, * borra. Abierta: A cambia PIN, B cierra. SW2 cierra.\r\n");
-    Uart_Printf("3 PIN incorrectos = alarma de %u s sin respuesta a teclas ni SW2.\r\n", (unsigned)(APP_ALARM_MS / 1000U));
 
     while (1)
     {
@@ -124,37 +142,46 @@ int main(void)
             React(ev, now);
         }
 
-        /* LEDs segun el estado */
-        if (Safe_State() == SAFE_ALARM)
+        UpdateLeds(now);
+
+        /* LCD: solo se reescribe si el texto cambio */
+        if (Time_Due(now, &lastLcd, APP_LCD_PERIOD_MS))
         {
-            if (Time_Due(now, &lastBlink, APP_ALARM_BLINK_MS))
+            char l0[17];
+            char l1[17];
+
+            SafeUi_Lcd(now, l0, l1);
+            if (strcmp(l0, shown0) != 0)
             {
-                blinkOn = !blinkOn;
-                Leds_Set(false, blinkOn);
+                if (Lcd_Print(0U, l0))
+                {
+                    (void)strcpy(shown0, l0);
+                }
+            }
+            if (strcmp(l1, shown1) != 0)
+            {
+                if (Lcd_Print(1U, l1))
+                {
+                    (void)strcpy(shown1, l1);
+                }
             }
         }
-        else if (Safe_State() != prev)
+
+        /* Matriz: Max7219_Draw solo envia las filas que cambiaron */
+        if (Time_Due(now, &lastMatrix, APP_MATRIX_PERIOD_MS))
         {
-            if (Safe_State() == SAFE_LOCKED)
-            {
-                Leds_Set(false, true);
-            }
-            else
-            {
-                Leds_Set(true, false);
-            }
+            uint8_t rows[8];
+
+            SafeUi_Icon(now, rows);
+            (void)Max7219_Draw(rows);
         }
-        else
-        {
-            /* sin cambio de estado */
-        }
-        prev = Safe_State();
 
         if (Time_Due(now, &last, 1000U))
         {
-            Uart_Printf("ms=%lu  estado=%s  intentos=%lu  alarma=%lus  autocierre=%lus\r\n", (unsigned long)now,
-                        Safe_StateName(), (unsigned long)Safe_Attempts(),
-                        (unsigned long)Safe_AlarmLeftS(now), (unsigned long)Safe_OpenLeftS(now));
+            Uart_Printf("ms=%lu  estado=%s  intentos=%lu  alarma=%lus  autocierre=%lus  lcd_err=%lu\r\n",
+                        (unsigned long)now, Safe_StateName(), (unsigned long)Safe_Attempts(),
+                        (unsigned long)Safe_AlarmLeftS(now), (unsigned long)Safe_OpenLeftS(now),
+                        (unsigned long)Lcd_ErrorCount());
         }
 
         while (Uart_ReadByte(&b))
