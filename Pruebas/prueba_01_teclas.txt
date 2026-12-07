@@ -1,0 +1,58 @@
+Caja fuerte: CTIMER0=96000000 Hz
+Teclas: 0-9 PIN, # confirma, * borra, A cambiar PIN, B cerrar/cancelar, SW2 cierra
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Estado inicial: BLOQUEADA
+ms=2000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=4000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 1
+TECLA: 2
+TECLA: 3
+ms=6000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: A
+TECLA: 4
+TECLA: 5
+ms=8000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 6
+TECLA: B
+ms=10000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 7
+TECLA: 8
+TECLA: 9
+TECLA: C
+ms=12000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: *
+[13352 ms] BORRADO
+TECLA: 0
+ms=14000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: #
+[14432 ms] PIN INCORRECTO: intento 1/3
+TECLA: D
+ms=16000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=18000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: D
+TECLA: #
+[18624 ms] PIN INCORRECTO: intento 2/3
+TECLA: 0
+TECLA: *
+[19824 ms] BORRADO
+ms=20000 estado=BLOQUEADA intentos=2 lcd_err=0
+TECLA: C
+TECLA: 9
+TECLA: 8
+TECLA: 7
+ms=22000 estado=BLOQUEADA intentos=2 lcd_err=0
+TECLA: B
+TECLA: 6
+TECLA: 5
+ms=24000 estado=BLOQUEADA intentos=2 lcd_err=0
+TECLA: 4
+TECLA: A
+TECLA: 3
+TECLA: 2
+ms=26000 estado=BLOQUEADA intentos=2 lcd_err=0
+TECLA: 1
+ms=28000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=30000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=32000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=34000 estado=BLOQUEADA intentos=2 lcd_err=0

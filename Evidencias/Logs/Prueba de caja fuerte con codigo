@@ -1,0 +1,110 @@
+Caja fuerte: CTIMER0=96000000 Hz
+Teclas: 0-9 PIN, # confirma, * borra, A cambiar PIN, B cerrar/cancelar, SW2 cierra
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Estado inicial: BLOQUEADA
+ms=2000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=4000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=6000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=8000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=10000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=12000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=14000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=16000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=18000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=20000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=22000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=24000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=26000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=28000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=30000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=32000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=34000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=36000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=38000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=40000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=42000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=44000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=46000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=48000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=50000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=52000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=54000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=56000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=58000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=60000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=62000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=64000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=66000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=68000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=70000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=72000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=74000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 1
+TECLA: 2
+TECLA: 3
+ms=76000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: A
+TECLA: 4
+ms=78000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 5
+TECLA: 6
+TECLA: B
+ms=80000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 7
+TECLA: 8
+TECLA: 9
+TECLA: C
+TECLA: *
+[81992 ms] BORRADO
+ms=82000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 0
+TECLA: #
+[82688 ms] PIN INCORRECTO: intento 1/3
+TECLA: D
+ms=84000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=86000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=88000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=90000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=92000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=94000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=96000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=98000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=100000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=102000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=104000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=106000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=108000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=110000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=112000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=114000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=116000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=118000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=120000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=122000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=124000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=126000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=128000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=130000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=132000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=134000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=136000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=138000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=140000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=142000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=144000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=146000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=148000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=150000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=152000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=154000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=156000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=158000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=160000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=162000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=164000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=166000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=168000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=170000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=172000 estado=BLOQUEADA intentos=1 lcd_err=0
+ms=174000 estado=BLOQUEADA intentos=1 lcd_err=0
