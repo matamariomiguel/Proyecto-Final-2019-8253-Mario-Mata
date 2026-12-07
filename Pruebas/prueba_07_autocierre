@@ -1,0 +1,73 @@
+ms=76000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=78000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=80000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=82000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=84000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=86000 estado=BLOQUEADA intentos=0 lcd_err=0
+Caja fuerte: CTIMER0=96000000 Hz
+Teclas: 0-9 PIN, # confirma, * borra, A cambiar PIN, B cerrar/cancelar, SW2 cierra
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Estado inicial: BLOQUEADA
+ms=2000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=4000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=6000 estado=BLOQUEADA intentos=0 lcd_err=0
+Caja fuerte: CTIMER0=96000000 Hz
+Teclas: 0-9 PIN, # confirma, * borra, A cambiar PIN, B cerrar/cancelar, SW2 cierra
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Estado inicial: BLOQUEADA
+ms=2000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=4000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=6000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=8000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 1
+TECLA: 2
+TECLA: 3
+TECLA: 4
+ms=10000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: #
+[10488 ms] PIN CORRECTO: caja abierta
+ms=12000 estado=ABIERTA intentos=0 lcd_err=0
+ms=14000 estado=ABIERTA intentos=0 lcd_err=0
+ms=16000 estado=ABIERTA intentos=0 lcd_err=0
+ms=18000 estado=ABIERTA intentos=0 lcd_err=0
+ms=20000 estado=ABIERTA intentos=0 lcd_err=0
+[20488 ms] Caja cerrada
+ms=22000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=24000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=26000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=28000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 1
+ms=30000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 2
+TECLA: 3
+TECLA: 4
+ms=32000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: #
+[32144 ms] PIN CORRECTO: caja abierta
+ms=34000 estado=ABIERTA intentos=0 lcd_err=0
+ms=36000 estado=ABIERTA intentos=0 lcd_err=0
+ms=38000 estado=ABIERTA intentos=0 lcd_err=0
+ms=40000 estado=ABIERTA intentos=0 lcd_err=0
+ms=42000 estado=ABIERTA intentos=0 lcd_err=0
+[42144 ms] Caja cerrada
+ms=44000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=46000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=48000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 1
+TECLA: 2
+ms=50000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 3
+TECLA: 4
+TECLA: #
+[51560 ms] PIN CORRECTO: caja abierta
+ms=52000 estado=ABIERTA intentos=0 lcd_err=0
+ms=54000 estado=ABIERTA intentos=0 lcd_err=0
+ms=56000 estado=ABIERTA intentos=0 lcd_err=0
+ms=58000 estado=ABIERTA intentos=0 lcd_err=0
+ms=60000 estado=ABIERTA intentos=0 lcd_err=0
+[61560 ms] Caja cerrada
+ms=62000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=64000 estado=BLOQUEADA intentos=0 lcd_err=0
+ms=66000 estado=BLOQUEADA intentos=0 lcd_err=0
