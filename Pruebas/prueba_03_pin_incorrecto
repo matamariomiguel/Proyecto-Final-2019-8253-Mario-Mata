@@ -1,0 +1,62 @@
+Caja fuerte: CTIMER0=96000000 Hz
+Teclas: 0-9 PIN, # confirma, * borra, A cambiar PIN, B cerrar/cancelar, SW2 cierra
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Estado inicial: BLOQUEADA
+ms=2000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 5
+ms=4000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 6
+TECLA: 8
+TECLA: 7
+TECLA: #
+[5536 ms] PIN INCORRECTO: intento 1/3
+ms=6000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: 9
+TECLA: 6
+TECLA: 3
+ms=8000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: #
+[8376 ms] PIN INCORRECTO: intento 2/3
+TECLA: 9
+ms=10000 estado=BLOQUEADA intentos=2 lcd_err=0
+TECLA: 0
+TECLA: #
+[10840 ms] ALARMA: bloqueo de 15 s
+ms=12000 estado=ALARMA intentos=3 lcd_err=0
+ms=14000 estado=ALARMA intentos=3 lcd_err=0
+ms=16000 estado=ALARMA intentos=3 lcd_err=0
+ms=18000 estado=ALARMA intentos=3 lcd_err=0
+ms=20000 estado=ALARMA intentos=3 lcd_err=0
+ms=22000 estado=ALARMA intentos=3 lcd_err=0
+ms=24000 estado=ALARMA intentos=3 lcd_err=0
+[25840 ms] Fin del bloqueo: caja cerrada
+ms=26000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 5
+TECLA: 6
+TECLA: 2
+ms=28000 estado=BLOQUEADA intentos=0 lcd_err=0
+TECLA: 4
+TECLA: #
+[28904 ms] PIN INCORRECTO: intento 1/3
+ms=30000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: 3
+ms=32000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: 2
+TECLA: 4
+ms=34000 estado=BLOQUEADA intentos=1 lcd_err=0
+TECLA: #
+[34208 ms] PIN INCORRECTO: intento 2/3
+ms=36000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=38000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=40000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=42000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=44000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=46000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=48000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=50000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=52000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=54000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=56000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=58000 estado=BLOQUEADA intentos=2 lcd_err=0
+ms=60000 estado=BLOQUEADA intentos=2 lcd_err=0
