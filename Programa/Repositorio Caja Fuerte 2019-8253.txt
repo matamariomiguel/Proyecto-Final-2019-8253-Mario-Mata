@@ -1,0 +1,111 @@
+PROYECTO FINAL: CAJA FUERTE ELECTRONICA
+Tarjeta FRDM-MCXA156 (MCXA156VLL, Cortex-M33)
+=====================================================================
+
+Autor:      Mario Mata
+Matricula:  2019-8253
+Usuario de GitHub: matamariomiguel
+
+REPOSITORIO
+-----------
+https://github.com/matamariomiguel/Proyecto-Final-2019-8253-Mario-Mata.git
+
+Video de demostracion: (pegar aqui el enlace cuando este subido)
+
+
+DESCRIPCION
+-----------
+Caja fuerte electronica controlada por la FRDM-MCXA156. El usuario escribe
+un PIN de 4 digitos en un teclado matricial 4x4. El estado se muestra en una
+LCD 16x2, una matriz de LEDs 8x8, dos LEDs indicadores y un buzzer pasivo.
+Tras 3 PIN incorrectos seguidos el sistema se bloquea 15 s con una alarma.
+El firmware esta escrito en C, es 100 % modular, no usa retardos bloqueantes
+y usa interrupciones para los eventos externos.
+La propuesta original es de @JoelC (documento "Propuesta: Caja Fuerte con
+Keypad, LCD, Matriz de LEDs y Buzzer").
+
+
+FUNCIONAMIENTO
+--------------
+PIN de fabrica: 1234 (se restablece al reiniciar la placa; no se guarda en
+memoria, limitacion aceptada en la propuesta).
+
+Estados:
+  BLOQUEADA      LED rojo fijo        candado con barra de progreso
+  ABIERTA        LED verde fijo       palomita, cuenta regresiva en la LCD
+  CAMBIO DE PIN  LED verde fijo       letra P con barra de progreso
+  ALARMA         LED rojo parpadea    X parpadeante, segundos restantes
+
+Teclas:
+  0 a 9   agrega un digito al PIN (maximo 4)
+  #       confirma el PIN, o guarda el PIN nuevo
+  *       borra lo escrito
+  A       con la caja abierta, inicia el cambio de PIN
+  B       con la caja abierta, la cierra; en cambio de PIN, cancela
+  SW2     cierra la caja de inmediato (interrupcion)
+
+Reglas:
+  - 3 PIN incorrectos seguidos: alarma de 15 s. Las teclas y SW2 se ignoran.
+  - La caja abierta se cierra sola a los 10 s sin actividad.
+  - Cada evento importante se registra por UART (115200 8N1).
+
+
+HARDWARE Y PINES
+----------------
+  Teclado fila 1 a 4     P2_17, P0_18, P0_20, P0_22   (J8 pines 8, 15, 17, 19)
+  Teclado columna 1 a 4  P2_0, P4_2, P4_4, P4_6       (J8 pines 21, 23, 25, 27)
+  LCD I2C (PCF8574)      SDA P0_16 (J8 13), SCL P0_17 (J8 14), dir. 0x27
+  MAX7219                DIN P2_1 (J8 22), CLK P4_3 (J8 24), CS P4_5 (J8 26)
+  Buzzer pasivo          P4_7 (J8 28)
+  LED verde              P3_22 (J8 6)
+  LED rojo               P2_5 (J4 4)
+  SW2                    P1_7 (pulsador de la tarjeta)
+  UART de depuracion     P0_2, P0_3 (USB de la tarjeta)
+  LCD y MAX7219 a 5 V (J3 pin 10) y GND (J3 pin 12)
+
+Perifericos de la MCU: GPIO, GPIO con interrupcion (SW2), LPI2C0 (LCD y
+sensor P3T1755), UART con interrupcion de recepcion, CTIMER0 (base de
+tiempo de 1 ms) y CTIMER1 (interrupcion de comparacion del buzzer).
+
+
+ESTRUCTURA DEL FIRMWARE
+-----------------------
+Carpeta del proyecto: Programa/Caja-Fuerte-2019-8253/source/
+
+  Drivers:   tick_app, uart_app, sw2_app, keypad_app, temp_app, lcd_app,
+             leds_app, max7219_app, buzzer_app
+  Logica:    safe_logic  (maquina de estados, sin hardware, probada en PC)
+  Interfaz:  safe_ui     (textos de la LCD e iconos, sin hardware)
+  Aplicacion: app_core   (une todo)
+  Principal: Caja-Fuerte-2019-8253.c  (main: App_Init y App_Service)
+  Config:    app_config.h (pines), app_params.h (PIN, tiempos, matriz)
+
+Pruebas en PC de la logica: carpeta host/ (test_safe.c y test_ui.c).
+
+
+COMPILACION
+-----------
+IDE: MCUXpresso IDE 25.6.136, SDK 25.06.00, MCXA156VLL.
+Banderas: -Wall -Wextra. Resultado: 0 errores y 0 advertencias.
+Uso de memoria: unos 35.8 KB de flash y 10.6 KB de RAM.
+
+
+PRUEBAS DE ACEPTACION (evidencias en docs/evidencias/)
+------------------------------------------------------
+  1. Las 16 teclas por UART
+  2. PIN correcto
+  3. PIN incorrecto
+  4. Alarma de 15 s
+  5. Cambio de PIN
+  6. Cierre con SW2
+  7. Cierre automatico a los 10 s
+  8. LCD y matriz juntas (lcd_err = 0)
+  9. Compilacion sin advertencias
+
+
+NOTAS
+-----
+  - La LCD muestra "BLOQ. INT:n/3" porque "BLOQUEADA INT:n/3" mide 17
+    caracteres y la pantalla solo tiene 16.
+  - Algunos archivos del SDK de NXP se editaron con (void) en parametros sin
+    usar para eliminar advertencias de -Wextra.
