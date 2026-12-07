@@ -1,0 +1,359 @@
+Caja fuerte: prueba de la logica. CTIMER0=96000000 Hz
+PIN de fabrica 1234. # confirma, * borra. Abierta: A cambia PIN, B cierra. SW2 cierra.
+3 PIN incorrectos = alarma de 15 s sin respuesta a teclas ni SW2.
+ms=1000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=2000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=3000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=4000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=5000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=6000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=7000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=8000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=9000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=10000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=11000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=12000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=13000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=14000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=15000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=16000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=17000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=18000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=19000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=20000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=21000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+ms=22000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+ms=23000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+ms=24000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=25000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=26000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=27000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=28000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=29000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+ms=30000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=9s
+ms=31000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=8s
+ms=32000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=7s
+ms=33000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=6s
+Caja fuerte: prueba de la logica. CTIMER0=96000000 Hz
+PIN de fabrica 1234. # confirma, * borra. Abierta: A cambia PIN, B cierra. SW2 cierra.
+3 PIN incorrectos = alarma de 15 s sin respuesta a teclas ni SW2.
+ms=1000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=2000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=3000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=4000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=5000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=6000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+ms=7000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=8000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=9000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+ms=10000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=9s
+ms=11000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=8s
+ms=12000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=7s
+ms=13000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=6s
+ms=14000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=5s
+ms=15000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=4s
+ms=16000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=3s
+ms=17000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=2s
+ms=18000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=1s
+EVENTO: caja cerrada  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=19000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=20000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=21000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=22000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=23000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=24000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+ms=25000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+ms=26000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=27000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA B
+ms=28000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=29000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=30000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=31000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=32000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+TECLA 1
+ms=33000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+TECLA 2
+TECLA 3
+ms=34000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+TECLA 4
+ms=35000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+TECLA B
+EVENTO: caja cerrada  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=36000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=37000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=38000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=39000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=40000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=41000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+ms=42000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+ms=43000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=44000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=45000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+SW2 en 45969 ms
+EVENTO: caja cerrada  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=46000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=47000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=48000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=49000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=50000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=51000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=52000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+ms=53000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=54000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN INCORRECTO  -> estado=BLOQUEADA  escrito=0  intentos=1
+ms=55000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=56000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=1
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=1
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=1
+ms=57000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=1
+TECLA #
+EVENTO: PIN INCORRECTO  -> estado=BLOQUEADA  escrito=0  intentos=2
+ms=58000  estado=BLOQUEADA  intentos=2  alarma=0s  autocierre=0s
+ms=59000  estado=BLOQUEADA  intentos=2  alarma=0s  autocierre=0s
+ms=60000  estado=BLOQUEADA  intentos=2  alarma=0s  autocierre=0s
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=2
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=2
+TECLA 0
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=2
+ms=61000  estado=BLOQUEADA  intentos=2  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: ALARMA 15 s  -> estado=ALARMA  escrito=0  intentos=3
+ms=62000  estado=ALARMA  intentos=3  alarma=15s  autocierre=0s
+ms=63000  estado=ALARMA  intentos=3  alarma=14s  autocierre=0s
+ms=64000  estado=ALARMA  intentos=3  alarma=13s  autocierre=0s
+ms=65000  estado=ALARMA  intentos=3  alarma=12s  autocierre=0s
+ms=66000  estado=ALARMA  intentos=3  alarma=11s  autocierre=0s
+ms=67000  estado=ALARMA  intentos=3  alarma=10s  autocierre=0s
+ms=68000  estado=ALARMA  intentos=3  alarma=9s  autocierre=0s
+ms=69000  estado=ALARMA  intentos=3  alarma=8s  autocierre=0s
+ms=70000  estado=ALARMA  intentos=3  alarma=7s  autocierre=0s
+ms=71000  estado=ALARMA  intentos=3  alarma=6s  autocierre=0s
+ms=72000  estado=ALARMA  intentos=3  alarma=5s  autocierre=0s
+ms=73000  estado=ALARMA  intentos=3  alarma=4s  autocierre=0s
+ms=74000  estado=ALARMA  intentos=3  alarma=3s  autocierre=0s
+ms=75000  estado=ALARMA  intentos=3  alarma=2s  autocierre=0s
+ms=76000  estado=ALARMA  intentos=3  alarma=1s  autocierre=0s
+EVENTO: fin de la alarma  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=77000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=78000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=79000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=80000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=81000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=82000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=83000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=84000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=85000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=86000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=87000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=88000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=89000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=90000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=91000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=92000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=93000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=94000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=95000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=96000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=97000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=98000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=99000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=100000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=101000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=102000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=103000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=104000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=105000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=106000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=107000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=108000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=109000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=110000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA A
+ms=111000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=112000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=113000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=114000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=115000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=116000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=117000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+ms=118000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+ms=119000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=120000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=121000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=122000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+TECLA A
+EVENTO: cambio de PIN  -> estado=CAMBIO PIN  escrito=0  intentos=0
+ms=123000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=10s
+ms=124000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=9s
+TECLA 5
+EVENTO: tecla aceptada  -> estado=CAMBIO PIN  escrito=1  intentos=0
+ms=125000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=10s
+TECLA 6
+EVENTO: tecla aceptada  -> estado=CAMBIO PIN  escrito=2  intentos=0
+ms=126000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=10s
+TECLA 7
+EVENTO: tecla aceptada  -> estado=CAMBIO PIN  escrito=3  intentos=0
+ms=127000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=10s
+TECLA 8
+EVENTO: tecla aceptada  -> estado=CAMBIO PIN  escrito=4  intentos=0
+ms=128000  estado=CAMBIO PIN  intentos=0  alarma=0s  autocierre=10s
+TECLA #
+EVENTO: PIN nuevo guardado  -> estado=ABIERTA  escrito=0  intentos=0
+ms=129000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+ms=130000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=9s
+ms=131000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=8s
+TECLA B
+EVENTO: caja cerrada  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=132000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 5
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+ms=133000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 6
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+TECLA 7
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+TECLA 8
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=134000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN CORRECTO: abierta  -> estado=ABIERTA  escrito=0  intentos=0
+ms=135000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+ms=136000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=9s
+TECLA A
+EVENTO: cambio de PIN  -> estado=CAMBIO PIN  escrito=0  intentos=0
+TECLA B
+EVENTO: cambio cancelado  -> estado=ABIERTA  escrito=0  intentos=0
+ms=137000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=10s
+ms=138000  estado=ABIERTA  intentos=0  alarma=0s  autocierre=9s
+TECLA B
+EVENTO: caja cerrada  -> estado=BLOQUEADA  escrito=0  intentos=0
+ms=139000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+ms=140000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 1
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=1  intentos=0
+TECLA 2
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=2  intentos=0
+ms=141000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA 3
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=3  intentos=0
+TECLA 4
+EVENTO: tecla aceptada  -> estado=BLOQUEADA  escrito=4  intentos=0
+ms=142000  estado=BLOQUEADA  intentos=0  alarma=0s  autocierre=0s
+TECLA #
+EVENTO: PIN INCORRECTO  -> estado=BLOQUEADA  escrito=0  intentos=1
+ms=143000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=144000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=145000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=146000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=147000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=148000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=149000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=150000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=151000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=152000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=153000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=154000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=155000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=156000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=157000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=158000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=159000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=160000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=161000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=162000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=163000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=164000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=165000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=166000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=167000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=168000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=169000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=170000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=171000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=172000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=173000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=174000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=175000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=176000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=177000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=178000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=179000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=180000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=181000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=182000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=183000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=184000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=185000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=186000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=187000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=188000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=189000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
+ms=190000  estado=BLOQUEADA  intentos=1  alarma=0s  autocierre=0s
