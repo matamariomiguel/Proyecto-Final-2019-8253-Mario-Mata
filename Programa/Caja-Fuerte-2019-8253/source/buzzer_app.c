@@ -18,12 +18,13 @@ typedef struct
     uint16_t durMs;
 } note_t;
 
-static const note_t k_key[]   = { { 2000U, 40U } };
-static const note_t k_open[]  = { { 523U, 90U }, { 659U, 90U }, { 784U, 90U }, { 1047U, 220U } };
-static const note_t k_wrong[] = { { 196U, 450U } };
-static const note_t k_alarm[] = { { 900U, 250U }, { 1400U, 250U } };
-static const note_t k_close[] = { { 784U, 110U }, { 523U, 200U } };
-static const note_t k_saved[] = { { 784U, 90U }, { 1047U, 90U }, { 1319U, 200U } };
+/* Notas cerca de la resonancia tipica de un buzzer pasivo (2 a 4 kHz) para que suene fuerte */
+static const note_t k_key[]   = { { 2700U, 40U } };
+static const note_t k_open[]  = { { 1319U, 90U }, { 1568U, 90U }, { 1976U, 90U }, { 2637U, 220U } };
+static const note_t k_wrong[] = { { 1000U, 200U }, { 0U, 60U }, { 1000U, 200U } };
+static const note_t k_alarm[] = { { 2000U, 250U }, { 3000U, 250U } };
+static const note_t k_close[] = { { 2349U, 110U }, { 1568U, 200U } };
+static const note_t k_saved[] = { { 1976U, 90U }, { 2349U, 90U }, { 2637U, 200U } };
 
 #define COUNT_OF(a) ((uint32_t)(sizeof(a) / sizeof((a)[0])))
 
