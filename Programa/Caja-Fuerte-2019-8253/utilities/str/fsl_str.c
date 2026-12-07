@@ -107,6 +107,7 @@ static uint8_t PrintGetSignChar(long long int ival, uint32_t flags_used, char *s
 
 static uint32_t PrintGetWidth(const char **p, va_list *ap)
 {
+	(void)ap;
     uint32_t field_width = 0;
     uint8_t done         = 0U;
     char c;
@@ -136,7 +137,10 @@ static uint32_t PrintGetWidth(const char **p, va_list *ap)
 
 static uint32_t PrintGetPrecision(const char **s, va_list *ap, bool *valid_precision_width)
 {
+	(void)ap;
+	(void)valid_precision_width;
     const char *p            = *s;
+
     uint32_t precision_width = 6U;
     uint8_t done             = 0U;
 
@@ -220,6 +224,10 @@ static void PrintOutputdifFobpu(uint32_t flags_used,
                                 char *buf,
                                 int32_t *count)
 {
+
+	(void)flags_used;
+	    (void)schar;
+
 #if (defined(PRINTF_ADVANCED_ENABLE) && (PRINTF_ADVANCED_ENABLE > 0U))
     /* Do the ZERO pad. */
     if (0U != (flags_used & (uint32_t)kPRINTF_Zero))
@@ -273,6 +281,9 @@ static void PrintOutputxX(uint32_t flags_used,
                           char *buf,
                           int32_t *count)
 {
+	(void)flags_used;
+	(void)use_caps;
+
 #if (defined(PRINTF_ADVANCED_ENABLE) && (PRINTF_ADVANCED_ENABLE > 0U))
     uint8_t dschar = 0;
     if (0U != (flags_used & (uint32_t)kPRINTF_Zero))
@@ -1452,6 +1463,7 @@ static uint8_t StrFormatScanfStringHandling(char **str, uint32_t *flag, uint32_t
 static void StrFormatScanfHandleChar(
     const char **Cp, uint32_t *field_width, char **buf, uint32_t flag, uint32_t *n_decode, uint32_t *nassigned)
 {
+	(void)flag;
 #if (defined(SCANF_ADVANCED_ENABLE) && (SCANF_ADVANCED_ENABLE > 0U))
     uint8_t added = 0;
 #endif
@@ -1491,6 +1503,7 @@ static void StrFormatScanfHandleChar(
 static void StrFormatScanfHandleString(
     const char **Sp, uint32_t *field_width, char **buf, uint32_t flag, uint32_t *n_decode, uint32_t *nassigned)
 {
+	 (void)flag;
 #if (defined(SCANF_ADVANCED_ENABLE) && (SCANF_ADVANCED_ENABLE > 0U))
     uint8_t added = 0;
 #endif
