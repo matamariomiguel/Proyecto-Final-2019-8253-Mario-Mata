@@ -23,7 +23,8 @@ void SafeUi_Lcd(uint32_t nowMs, char line0[17], char line1[17])
     switch (Safe_State())
     {
     case SAFE_LOCKED:
-        (void)snprintf(line0, 17U, "BLOQUEADA I:%u/%u",
+        /* "BLOQUEADA INT:n/3" mide 17 caracteres y la LCD tiene 16: se abrevia a "BLOQ." */
+        (void)snprintf(line0, 17U, "BLOQ. INT:%u/%u",
                        (unsigned)(Safe_Attempts() % 10U), (unsigned)(APP_MAX_ATTEMPTS % 10U));
         PinMask(line1);
         break;
