@@ -16,8 +16,18 @@
 #include "temp_app.h"
 #include "lcd_app.h"
 #include "leds_app.h"
+#include "max7219_app.h"
 
-/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor, LCD y LEDs).
+/* Iconos de prueba: bit 7 de cada fila = columna izquierda */
+static const uint8_t k_lock[8]  = { 0x3CU, 0x42U, 0x42U, 0x7EU, 0x7EU, 0x7EU, 0x00U, 0x00U };
+static const uint8_t k_check[8] = { 0x00U, 0x01U, 0x03U, 0x86U, 0xCCU, 0x78U, 0x30U, 0x00U };
+static const uint8_t k_pch[8]   = { 0x7CU, 0x66U, 0x66U, 0x7CU, 0x60U, 0x60U, 0x00U, 0x00U };
+static const uint8_t k_cross[8] = { 0x81U, 0x42U, 0x24U, 0x18U, 0x18U, 0x24U, 0x42U, 0x81U };
+static const uint8_t k_full[8]  = { 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU, 0xFFU };
+static const uint8_t k_blank[8] = { 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U };
+static const uint8_t k_dot[8]   = { 0x80U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U, 0x00U };
+
+/* MAIN TEMPORAL de prueba de la base (tick, UART, SW2, teclado, sensor, LCD, LEDs y matriz).
    Se reemplaza por el main definitivo al integrar la aplicacion. */
 int main(void)
 {
@@ -43,6 +53,8 @@ int main(void)
     tempOk = Temp_Init();      /* inicia el I2C que usa tambien la LCD */
     Lcd_Init();
     Leds_Init();
+    Max7219_Init();
+    (void)Max7219_Draw(k_lock);
 
     Uart_Printf("Caja fuerte: prueba de base. CTIMER0=%lu Hz\r\n", (unsigned long)clk);
     Uart_Printf("I2C P3T1755: %s\r\n", tempOk ? "responde" : "SIN RESPUESTA");
@@ -54,7 +66,8 @@ int main(void)
     {
         Uart_Printf("LCD I2C: NO RESPONDE (revisa SDA/SCL, GND y 5V)\r\n");
     }
-    Uart_Printf("LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga todo.\r\n");
+    Uart_Printf("Matriz: 1=candado 2=palomita 3=P 4=X 5=todo 6=apagada 7=punto superior izquierdo\r\n");
+    Uart_Printf("LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga los LEDs.\r\n");
 
     while (1)
     {
@@ -62,6 +75,7 @@ int main(void)
 
         Temp_Service(now);
         Lcd_Service(now);
+        Max7219_Service(now);
 
         if (blink && Time_Due(now, &lastBlink, APP_ALARM_BLINK_MS))
         {
@@ -103,36 +117,18 @@ int main(void)
             lastKey = Keypad_LastKey();
             Uart_Printf("TECLA: %c (total=%lu)\r\n", lastKey, (unsigned long)Keypad_PressCount());
 
-            if (lastKey == 'A')
-            {
-                blink = false;
-                Leds_Set(true, false);
-                Uart_Printf("LED: verde\r\n");
-            }
-            else if (lastKey == 'B')
-            {
-                blink = false;
-                Leds_Set(false, true);
-                Uart_Printf("LED: rojo\r\n");
-            }
-            else if (lastKey == 'C')
-            {
-                blink = false;
-                Leds_Set(true, true);
-                Uart_Printf("LED: ambos\r\n");
-            }
-            else if (lastKey == 'D')
-            {
-                blink = false;
-                Leds_Set(false, false);
-                Uart_Printf("LED: ninguno\r\n");
-            }
-            else if (lastKey == '*')
-            {
-                blink = true;
-                lastBlink = now;
-                Uart_Printf("LED: rojo parpadeando\r\n");
-            }
+            if (lastKey == '1')      { (void)Max7219_Draw(k_lock);  Uart_Printf("Matriz: candado\r\n"); }
+            else if (lastKey == '2') { (void)Max7219_Draw(k_check); Uart_Printf("Matriz: palomita\r\n"); }
+            else if (lastKey == '3') { (void)Max7219_Draw(k_pch);   Uart_Printf("Matriz: P\r\n"); }
+            else if (lastKey == '4') { (void)Max7219_Draw(k_cross); Uart_Printf("Matriz: X\r\n"); }
+            else if (lastKey == '5') { (void)Max7219_Draw(k_full);  Uart_Printf("Matriz: todo encendido\r\n"); }
+            else if (lastKey == '6') { (void)Max7219_Draw(k_blank); Uart_Printf("Matriz: apagada\r\n"); }
+            else if (lastKey == '7') { (void)Max7219_Draw(k_dot);   Uart_Printf("Matriz: punto superior izquierdo\r\n"); }
+            else if (lastKey == 'A') { blink = false; Leds_Set(true, false);  Uart_Printf("LED: verde\r\n"); }
+            else if (lastKey == 'B') { blink = false; Leds_Set(false, true);  Uart_Printf("LED: rojo\r\n"); }
+            else if (lastKey == 'C') { blink = false; Leds_Set(true, true);   Uart_Printf("LED: ambos\r\n"); }
+            else if (lastKey == 'D') { blink = false; Leds_Set(false, false); Uart_Printf("LED: ninguno\r\n"); }
+            else if (lastKey == '*') { blink = true; lastBlink = now;         Uart_Printf("LED: rojo parpadeando\r\n"); }
             else
             {
                 /* otras teclas: sin accion */

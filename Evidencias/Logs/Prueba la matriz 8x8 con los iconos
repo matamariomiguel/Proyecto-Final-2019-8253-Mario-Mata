@@ -1,0 +1,234 @@
+Caja fuerte: prueba de base. CTIMER0=96000000 Hz
+I2C P3T1755: responde
+LCD I2C: responde en 0x27
+Matriz: 1=candado 2=palomita 3=P 4=X 5=todo 6=apagada 7=punto superior izquierdo
+LEDs: A=verde B=rojo C=ambos D=ninguno *=rojo parpadea. SW2 apaga los LEDs.
+ms=1000  temp=29.68 C  err=0  lcd_err=0
+ms=2000  temp=29.68 C  err=0  lcd_err=0
+ms=3000  temp=29.75 C  err=0  lcd_err=0
+ms=4000  temp=29.62 C  err=0  lcd_err=0
+ms=5000  temp=29.68 C  err=0  lcd_err=0
+ms=6000  temp=29.75 C  err=0  lcd_err=0
+ms=7000  temp=29.68 C  err=0  lcd_err=0
+ms=8000  temp=29.75 C  err=0  lcd_err=0
+ms=9000  temp=29.68 C  err=0  lcd_err=0
+ms=10000  temp=29.68 C  err=0  lcd_err=0
+ms=11000  temp=29.62 C  err=0  lcd_err=0
+ms=12000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 1 (total=1)
+Matriz: candado
+ms=13000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 2 (total=2)
+Matriz: palomita
+ms=14000  temp=29.68 C  err=0  lcd_err=0
+ms=15000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 3 (total=3)
+Matriz: P
+ms=16000  temp=29.68 C  err=0  lcd_err=0
+ms=17000  temp=29.68 C  err=0  lcd_err=0
+ms=18000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 4 (total=4)
+Matriz: X
+ms=19000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 5 (total=5)
+Matriz: todo encendido
+TECLA: 6 (total=6)
+Matriz: apagada
+ms=20000  temp=29.75 C  err=0  lcd_err=0
+ms=21000  temp=29.75 C  err=0  lcd_err=0
+ms=22000  temp=29.68 C  err=0  lcd_err=0
+ms=23000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 5 (total=7)
+Matriz: todo encendido
+ms=24000  temp=29.62 C  err=0  lcd_err=0
+ms=25000  temp=29.75 C  err=0  lcd_err=0
+ms=26000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 6 (total=8)
+Matriz: apagada
+ms=27000  temp=29.75 C  err=0  lcd_err=0
+ms=28000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 7 (total=9)
+Matriz: punto superior izquierdo
+ms=29000  temp=29.68 C  err=0  lcd_err=0
+ms=30000  temp=29.68 C  err=0  lcd_err=0
+ms=31000  temp=29.75 C  err=0  lcd_err=0
+ms=32000  temp=29.75 C  err=0  lcd_err=0
+ms=33000  temp=29.75 C  err=0  lcd_err=0
+ms=34000  temp=29.75 C  err=0  lcd_err=0
+ms=35000  temp=29.68 C  err=0  lcd_err=0
+ms=36000  temp=29.68 C  err=0  lcd_err=0
+ms=37000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 7 (total=10)
+Matriz: punto superior izquierdo
+ms=38000  temp=29.68 C  err=0  lcd_err=0
+ms=39000  temp=29.68 C  err=0  lcd_err=0
+ms=40000  temp=29.75 C  err=0  lcd_err=0
+ms=41000  temp=29.75 C  err=0  lcd_err=0
+ms=42000  temp=29.68 C  err=0  lcd_err=0
+ms=43000  temp=29.75 C  err=0  lcd_err=0
+ms=44000  temp=29.68 C  err=0  lcd_err=0
+ms=45000  temp=29.75 C  err=0  lcd_err=0
+ms=46000  temp=29.75 C  err=0  lcd_err=0
+ms=47000  temp=29.75 C  err=0  lcd_err=0
+ms=48000  temp=29.75 C  err=0  lcd_err=0
+ms=49000  temp=29.68 C  err=0  lcd_err=0
+ms=50000  temp=29.68 C  err=0  lcd_err=0
+ms=51000  temp=29.68 C  err=0  lcd_err=0
+ms=52000  temp=29.75 C  err=0  lcd_err=0
+ms=53000  temp=29.75 C  err=0  lcd_err=0
+ms=54000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 1 (total=11)
+Matriz: candado
+ms=55000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 2 (total=12)
+Matriz: palomita
+ms=56000  temp=29.68 C  err=0  lcd_err=0
+ms=57000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 1 (total=13)
+Matriz: candado
+ms=58000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 2 (total=14)
+Matriz: palomita
+ms=59000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 3 (total=15)
+Matriz: P
+ms=60000  temp=29.75 C  err=0  lcd_err=0
+ms=61000  temp=29.68 C  err=0  lcd_err=0
+ms=62000  temp=29.75 C  err=0  lcd_err=0
+TECLA: A (total=16)
+LED: verde
+ms=63000  temp=29.68 C  err=0  lcd_err=0
+TECLA: A (total=17)
+LED: verde
+ms=64000  temp=29.81 C  err=0  lcd_err=0
+TECLA: A (total=18)
+LED: verde
+TECLA: B (total=19)
+LED: rojo
+ms=65000  temp=29.68 C  err=0  lcd_err=0
+TECLA: C (total=20)
+LED: ambos
+ms=66000  temp=29.75 C  err=0  lcd_err=0
+TECLA: D (total=21)
+LED: ninguno
+ms=67000  temp=29.75 C  err=0  lcd_err=0
+ms=68000  temp=29.68 C  err=0  lcd_err=0
+TECLA: * (total=22)
+LED: rojo parpadeando
+ms=69000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 7 (total=23)
+Matriz: punto superior izquierdo
+ms=70000  temp=29.75 C  err=0  lcd_err=0
+ms=71000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 4 (total=24)
+Matriz: X
+ms=72000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 5 (total=25)
+Matriz: todo encendido
+ms=73000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 6 (total=26)
+Matriz: apagada
+TECLA: 3 (total=27)
+Matriz: P
+ms=74000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 2 (total=28)
+Matriz: palomita
+TECLA: 1 (total=29)
+Matriz: candado
+ms=75000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 7 (total=30)
+Matriz: punto superior izquierdo
+TECLA: * (total=31)
+LED: rojo parpadeando
+TECLA: 0 (total=32)
+ms=76000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 8 (total=33)
+ms=77000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 9 (total=34)
+TECLA: 6 (total=35)
+Matriz: apagada
+TECLA: 5 (total=36)
+Matriz: todo encendido
+ms=78000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 4 (total=37)
+Matriz: X
+TECLA: 1 (total=38)
+Matriz: candado
+ms=79000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 2 (total=39)
+Matriz: palomita
+TECLA: 2 (total=40)
+Matriz: palomita
+ms=80000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 3 (total=41)
+Matriz: P
+TECLA: 3 (total=42)
+Matriz: P
+TECLA: 2 (total=43)
+Matriz: palomita
+ms=81000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 1 (total=44)
+Matriz: candado
+TECLA: 4 (total=45)
+Matriz: X
+ms=82000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 5 (total=46)
+Matriz: todo encendido
+TECLA: 6 (total=47)
+Matriz: apagada
+ms=83000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 5 (total=48)
+Matriz: todo encendido
+TECLA: 4 (total=49)
+Matriz: X
+TECLA: 1 (total=50)
+Matriz: candado
+ms=84000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 2 (total=51)
+Matriz: palomita
+TECLA: 3 (total=52)
+Matriz: P
+ms=85000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 2 (total=53)
+Matriz: palomita
+TECLA: 1 (total=54)
+Matriz: candado
+TECLA: 2 (total=55)
+Matriz: palomita
+ms=86000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 3 (total=56)
+Matriz: P
+TECLA: 2 (total=57)
+Matriz: palomita
+TECLA: 1 (total=58)
+Matriz: candado
+ms=87000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 3 (total=59)
+Matriz: P
+TECLA: 2 (total=60)
+Matriz: palomita
+ms=88000  temp=29.75 C  err=0  lcd_err=0
+ms=89000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 3 (total=61)
+Matriz: P
+TECLA: 2 (total=62)
+Matriz: palomita
+ms=90000  temp=29.75 C  err=0  lcd_err=0
+TECLA: 1 (total=63)
+Matriz: candado
+TECLA: 2 (total=64)
+Matriz: palomita
+ms=91000  temp=29.68 C  err=0  lcd_err=0
+TECLA: 3 (total=65)
+Matriz: P
+TECLA: 1 (total=66)
+Matriz: candado
+ms=92000  temp=29.68 C  err=0  lcd_err=0
+ms=93000  temp=29.75 C  err=0  lcd_err=0
+ms=94000  temp=29.75 C  err=0  lcd_err=0
+ms=95000  temp=29.68 C  err=0  lcd_err=0
+ms=96000  temp=29.68 C  err=0  lcd_err=0
+ms=97000  temp=29.68 C  err=0  lcd_err=0
+ms=98000  temp=29.68 C  err=0  lcd_err=0
+ms=99000  temp=29.75 C  err=0  lcd_err=0
+ms=100000  temp=29.75 C  err=0  lcd_err=0
