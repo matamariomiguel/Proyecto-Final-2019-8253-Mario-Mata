@@ -18,11 +18,11 @@ typedef struct
     uint16_t durMs;
 } note_t;
 
-/* Todas las notas quedan cerca de la resonancia tipica de un buzzer pasivo (2.5 a 3.8 kHz).
-   Los sonidos se distinguen por ritmo y duracion, no por tonos graves que suenan muy bajo. */
+/* Casi todas las notas quedan cerca de la resonancia tipica de un buzzer pasivo (2.5 a 3.8 kHz).
+   El tono de error es un solo tono largo y mas grave (1.2 kHz), como pide la propuesta. */
 static const note_t k_key[]   = { { 3000U, 50U } };
 static const note_t k_open[]  = { { 2500U, 100U }, { 3000U, 100U }, { 3500U, 100U }, { 3800U, 300U } };
-static const note_t k_wrong[] = { { 2500U, 250U }, { 0U, 80U }, { 2500U, 250U }, { 0U, 80U }, { 2500U, 250U } };
+static const note_t k_wrong[] = { { 1200U, 450U } };
 static const note_t k_alarm[] = { { 2700U, 200U }, { 3800U, 200U } };
 static const note_t k_close[] = { { 3800U, 120U }, { 3000U, 120U }, { 2500U, 250U } };
 static const note_t k_saved[] = { { 3000U, 100U }, { 0U, 50U }, { 3800U, 250U } };
