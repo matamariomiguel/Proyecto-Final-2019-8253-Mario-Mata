@@ -1,12 +1,9 @@
-/*
- * app_core.h
- *
- *
-/
+#ifndef APP_CORE_H
+#define APP_CORE_H
 
-#ifndef APP_CORE_H_
-#define APP_CORE_H_
+#include <stdint.h>
 
+void App_Init(void);
+void App_Service(uint32_t nowMs);
 
-
-#endif /* APP_CORE_H_ */
+#endif
